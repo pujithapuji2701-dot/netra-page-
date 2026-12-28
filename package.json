@@ -1,13 +1,17 @@
+
 {
   "name": "netra-page",
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "homepage": "https://pujithapuji2701-dot.github.io/netra-page/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "react": "^19.3.1",
