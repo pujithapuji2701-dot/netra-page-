@@ -1,16 +1,18 @@
+
 import { useState, useEffect } from 'react'
 import './App.css'
-import Header from './components/Header.jsx';
+import Header from './components/Header.jsx'
 
-function App() {  
+function App() {
+  return (
+    <>
+      <Header />
 
-    return (
-    	<>      
-        	<Header></Header>
-        	<main class="page">        
-            
-        	</main>      
-    	</>
+      <main className="page">
+        
+      </main>
+    </>
   )
 }
+
 export default App
