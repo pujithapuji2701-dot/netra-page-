@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://pujithapuji2701-dot.github.io/netra-page/",
+  "homepage": "https://pujithapuji2701-dot.github.io/netra-page-/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
